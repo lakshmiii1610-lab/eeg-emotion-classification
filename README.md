@@ -30,9 +30,11 @@ From one run on 2,132 rows (1,279 training, 853 test). Scores vary slightly betw
 | Decision Tree | 96.8% |
 
 ## Screenshots
-![Accuracy comparison](screenshots/comparison.png)
-![Random Forest confusion matrix](screenshots/random_forest_matrix.png)
-![Decision Tree confusion matrix](screenshots/decision_tree_matrix.png)
+![Accuracy comparison](comparison.png)
+
+![Random Forest confusion matrix](random_forest_matrix.png)
+
+![Decision Tree confusion matrix](decision_tree_matrix.png)
 
 ## Limitations
 - This is an academic exercise, not a diagnostic tool.
